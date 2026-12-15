@@ -1,0 +1,6 @@
+MA LECON 1
+
+
+add = je prepare
+commit = j'enregistre
+push = j'envoie sur github
